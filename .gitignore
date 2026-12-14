@@ -1,0 +1,15 @@
+# 环境与密钥(永远不进仓库!)
+.env
+*.key
+
+# Python 运行产物
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 数据集(体积大,不入库;README 里写下载方式)
+data/
+
+# macOS 杂物
+.DS_Store
